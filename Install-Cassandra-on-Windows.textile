@@ -1,0 +1,12 @@
+1. Installed Apache Cassandra Location : 
+C:\Users\a613274\apache-cassandra-3.11.1\bin
+
+2. check Cassandra Status : 
+In the path 'C:\Users\a613274\apache-cassandra-3.11.1\bin'
+Do 'nodetool status' 
+If cassandra is not running, run cassandra by executing 'cassandra.bat' 
+
+To run cqlsh, go to path C:\Users\a613274\apache-cassandra-3.11.1\bin
+and run command 'cqlsh'
+
+
