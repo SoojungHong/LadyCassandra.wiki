@@ -1,0 +1,2 @@
+https://docs.datastax.com/en/cql/3.1/cql/cql_reference/describe_r.html
+
