@@ -5,3 +5,12 @@ When to write to Cassandra, following error appeared
 17/12/06 14:57:00 ERROR QueryExecutor: Failed to execute: com.datastax.spark.connector.writer.RichBoundStatement@4d99dce8
 com.datastax.driver.core.exceptions.UnavailableException: Not enough replicas available for query at consistency LOCAL_QUORUM (2 required but only 1 alive)
 	at com.datastax.driver.core.exceptions.UnavailableException.copy(UnavailableException.java:128) 
+
+==> Solution was following. 
+1. Alter the keyspace using following command. 
+ALTER KEYSPACE "testkeyspace" WITH REPLICATION = {'class':'SimpleStrategy', 'replication_factor':'1'} AND durable_writes = true;
+
+2. on the cassandra bin Location (such as C:\cassandraInstall\bin\) 
+nodetool cleanup testkeyspace
+
+3. then write data into Cassandra
