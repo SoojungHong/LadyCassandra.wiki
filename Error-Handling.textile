@@ -1,0 +1,7 @@
+------------------------------------------------------
+When to write to Cassandra, following error appeared
+------------------------------------------------------
+(Error log)
+17/12/06 14:57:00 ERROR QueryExecutor: Failed to execute: com.datastax.spark.connector.writer.RichBoundStatement@4d99dce8
+com.datastax.driver.core.exceptions.UnavailableException: Not enough replicas available for query at consistency LOCAL_QUORUM (2 required but only 1 alive)
+	at com.datastax.driver.core.exceptions.UnavailableException.copy(UnavailableException.java:128) 
