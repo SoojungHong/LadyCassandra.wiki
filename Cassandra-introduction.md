@@ -23,3 +23,19 @@ The following figure shows a schematic view of how Cassandra uses data replicati
 ### Cassandra Query Language 
 
 Users can access Cassandra through its nodes using Cassandra Query Language (CQL). CQL treats the database (Keyspace) as a container of tables. Programmers use cqlsh: a prompt to work with CQL or separate application language drivers.
+
+### Cassandra Data Model
+
+Cassandra database is distributed over several machines that operate together. The outermost container is known as the Cluster. For failure handling, every node contains a replica, and in case of a failure, the replica takes charge. Cassandra arranges the nodes in a cluster, in a ring format, and assigns data to them.
+
+Keyspace is the outermost container for data in Cassandra. The basic attributes of a Keyspace in Cassandra are − Column families − Keyspace is a container for a list of one or more column families. A column family, in turn, is a container of a collection of rows. Each row contains ordered columns. Column families represent the structure of your data. Each keyspace has at least one and often many column families.
+
+![](https://www.tutorialspoint.com/cassandra/images/keyspace.jpg)
+
+A column family is a container for an ordered collection of rows. Each row, in turn, is an ordered collection of columns. The following table lists the points that differentiate a column family from a table of relational databases.
+
+![](https://www.tutorialspoint.com/cassandra/images/cassandra_column_family.jpg)
+
+A column is the basic data structure of Cassandra with three values, namely key or column name, value, and a time stamp. Given below is the structure of a column.
+
+![](https://www.tutorialspoint.com/cassandra/images/cassandra_structure_of_column.jpg)
