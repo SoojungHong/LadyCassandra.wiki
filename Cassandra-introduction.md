@@ -39,3 +39,42 @@ A column family is a container for an ordered collection of rows. Each row, in t
 A column is the basic data structure of Cassandra with three values, namely key or column name, value, and a time stamp. Given below is the structure of a column.
 
 ![](https://www.tutorialspoint.com/cassandra/images/cassandra_structure_of_column.jpg)
+
+### Create Keyspace
+
+CREATE KEYSPACE <identifier> WITH <properties>
+
+CREATE KEYSPACE “KeySpace Name”
+WITH replication = {'class': ‘Strategy name’, 'replication_factor' : ‘No.Of   replicas’};
+
+CREATE KEYSPACE “KeySpace Name”
+WITH replication = {'class': ‘Strategy name’, 'replication_factor' : ‘No.Of  replicas’}
+
+AND durable_writes = ‘Boolean value’;
+
+### Create Table
+
+You can create a table using the command CREATE TABLE. Given below is the syntax for creating a table.
+
+CREATE TABLE tablename(
+   column1 name datatype PRIMARYKEY,
+   column2 name data type,
+   column3 name data type.
+   )
+
+### Create data using cql
+
+You can insert data into the columns of a row in a table using the command INSERT. Given below is the syntax for creating data in a table.
+
+INSERT INTO <tablename>
+(<column1 name>, <column2 name>....)
+VALUES (<value1>, <value2>....)
+USING <option>
+
+
+cqlsh:tutorialspoint> INSERT INTO emp (emp_id, emp_name, emp_city,
+   emp_phone, emp_sal) VALUES(1,'ram', 'Hyderabad', 9848022338, 50000);
+
+cqlsh:tutorialspoint> INSERT INTO emp (emp_id, emp_name, emp_city,
+   emp_phone, emp_sal) VALUES(2,'robin', 'Hyderabad', 9848022339, 40000);
+ 
